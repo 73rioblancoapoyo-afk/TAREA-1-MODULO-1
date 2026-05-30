@@ -1,0 +1,10 @@
+Pregunta 4 — Reflexión de la semana
+la relacion de estos, Garantiza que los datos con los que trabaja la sociedad sean verídicos, verificados y éticos.
+Requiere de esa información confiable para que los ciudadanos tomen decisiones informadas.
+ Depende de la exactitud de los datos. Un código fuente o un repositorio de datos abiertos con información falsa o errónea genera fallos en los sistemas informáticos que impactan a los usuarios.
+ En Git, cada modificación del código queda registrada con un autor, una fecha y una explicación (commit). Nadie puede alterar el historial sin dejar rastro.
+ Esta misma lógica se aplica a la participación ciudadana moderna a través del Gobierno Abierto. Cuando los gobiernos publican sus presupuestos o leyes en plataformas digitales transparentes, los ciudadanos pueden auditar
+ Herramientas como Git permiten que miles de programadores de todo el mundo trabajen en un mismo proyecto de software libre sin destruirse el trabajo mutuamente
+ La participación ciudadana digital utiliza este mismo modelo. Permite que la sociedad civil colabore de forma masiva en la redacción de propuestas de ley
+ En internet, el uso irresponsable de la información produce noticias falsas y polarización.
+ En el trabajo técnico, la falta de orden produce conflictos de código que rompen el software.
